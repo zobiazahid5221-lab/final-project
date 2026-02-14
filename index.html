@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Virtual Study Room</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar">
+  <div class="logo">Study Room</div>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#tools">Study Tools</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- ===== HOME ===== -->
+<section id="home" class="page home">
+  <div class="home-content">
+    <h1>Virtual Study Room</h1>
+    <p>Your Personalized Online Study Room</p>
+    
+      <div class="image-grid">
+    <img src="https://images.pexels.com/photos/733857/pexels-photo-733857.jpeg" alt="study">
+    <img src="https://images.pexels.com/photos/4144294/pexels-photo-4144294.jpeg" alt="study">
+    <img src="https://images.pexels.com/photos/4476376/pexels-photo-4476376.jpeg" alt="study">
+  </div>
+  <br>
+  <br>
+    <button><a href="#tools">Get Started</a></button>
+  </div>
+</section>
+
+<!-- ===== STUDY TOOLS ===== -->
+<section id="tools" class="page tools">
+  <h1 class="main-heading">Study Tools</h1>
+
+  <div class="tools-grid">
+
+    <!-- Goals -->
+    <div class="tool-section">
+      <h2 class="tool-heading">Set Your Goals</h2>
+      <div class="tool-box task-box">
+        <h3>Task Manager</h3>
+        <input type="text" id="taskInput" placeholder="Enter task">
+        <button onclick="addTask()">Add</button>
+        <ul id="taskList"></ul>
+      </div>
+    </div>
+
+    <!-- Timer -->
+    <div class="tool-section">
+      <h2 class="tool-heading">Start Your Timer</h2>
+      <div class="tool-box timer-box">
+        <h3>Study Timer</h3>
+        <input type="number" id="minutes" placeholder="Enter minutes">
+        <div class="timer-controls">
+          <button onclick="startTimer()">Start</button>
+          <button onclick="resetTimer()">Reset</button>
+        </div>
+        <div id="timer">00:00</div>
+      </div>
+    </div>
+
+   <!-- Learning Image -->
+<div class="tool-section">
+  <h2 class="tool-heading">Begin Your Success</h2>
+  <div class="tool-box image-box">
+    <img src="https://images.pexels.com/photos/4144223/pexels-photo-4144223.jpeg" alt="Study">
+    
+    <button class="motivation-btn" onclick="showMotivation()">Get Motivation</button>
+
+    <div id="motivationQuotes" class="quotes-box"></div>
+  </div>
+</div>
+
+</section>
+
+ 
+<!-- ===== ABOUT ===== -->
+<section id="about" class="page about">
+
+  <h2 class="about-title">About Us</h2>
+
+  <p class="about-intro">
+    It is your personal virtual study room where you can organize your tasks, 
+    manage your time, and stay focused on your learning goals. 
+    Our platform helps students study smarter, not harder.
+  </p>
+
+  <div class="about-main">
+
+    <!-- Small Image -->
+    <div class="about-image">
+      <img src="https://images.pexels.com/photos/4145196/pexels-photo-4145196.jpeg" alt="Study">
+    </div>
+
+    <!-- Features -->
+    <div class="about-content">
+      <h3 class="feature-heading">What Our Website Does</h3>
+
+      <div class="about-box">
+        <h4>Focus Better</h4>
+        <p>Eliminate distractions and create a productive study environment.</p>
+      </div>
+
+      <div class="about-box">
+        <h4>Organize Tasks</h4>
+        <p>Plan your daily tasks and track your progress efficiently.</p>
+      </div>
+
+      <div class="about-box">
+        <h4>Boost Productivity</h4>
+        <p>Use built-in tools like timers and task managers to stay on track.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Reviews -->
+  <h3 class="review-heading">What Students Say</h3>
+
+  <div class="review-grid">
+    <div class="review-box">
+      <p>"This website really helps me manage my daily study routine."</p>
+      <h5>— Ali Khan</h5>
+    </div>
+
+    <div class="review-box">
+      <p>"Simple design, very useful tools. I love the study timer!"</p>
+      <h5>— Ayesha Noor</h5>
+    </div>
+
+    <div class="review-box">
+      <p>"Perfect website for students who want to stay organized."</p>
+      <h5>— Hamza Ahmed</h5>
+    </div>
+
+    <div class="review-box">
+      <p>"It motivates me to complete my daily goals on time."</p>
+      <h5>— Sara Malik</h5>
+    </div>
+  </div>
+
+</section>
+
+
+<!-- ===== CONTACT ===== -->
+<section id="contact" class="page contact">
+  <h2>Get In Touch</h2>
+  <form class="contact-form">
+    <input type="text" placeholder="First Name">
+     <input type="text" placeholder="Last Name">
+    <input type="email" placeholder="Email">
+     <div class="gender-group">
+      <label>Gender:</label>
+      <div class="gender-options">
+        <label>
+          <input type="radio" name="gender"> Male
+        </label>
+        <label>
+          <input type="radio" name="gender"> Female
+        </label>
+      </div>
+    </div>
+    <br>
+
+    <textarea rows="4" placeholder="feedback"></textarea>
+    <button>Submit</button>
+  </form>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  &copy; 2026 Virtual Study Room. All Rights Reserved.
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
